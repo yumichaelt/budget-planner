@@ -1,0 +1,237 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+    margin-top: 2rem;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titleGroup h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin: 0;
+}
+
+.subtitle {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    margin: 0.25rem 0 0 0;
+}
+
+/* THE STACK (Columns) */
+.stackGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+    position: relative;
+    /* For Waterline */
+}
+
+.column {
+    background: var(--color-surface);
+    border-radius: 12px;
+    padding: 1rem;
+    min-height: 400px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.columnHeader {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--color-border);
+    margin-bottom: 0.5rem;
+}
+
+.columnTitle {
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Priority Colors */
+.essential .columnHeader {
+    border-color: var(--color-green-primary);
+}
+
+.essential .columnTitle {
+    color: var(--color-green-primary);
+}
+
+.important .columnHeader {
+    border-color: var(--color-brand-primary);
+}
+
+.important .columnTitle {
+    color: var(--color-brand-primary);
+}
+
+.luxury .columnHeader {
+    border-color: var(--color-purple-primary, #a855f7);
+}
+
+/* Fallback purple */
+.luxury .columnTitle {
+    color: var(--color-purple-primary, #a855f7);
+}
+
+.columnMeta {
+    font-size: 0.75rem;
+    color: var(--color-text-tertiary);
+    margin-top: 0.25rem;
+}
+
+/* CARDS */
+.card {
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    padding: 1rem;
+    cursor: grab;
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.card:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.cardHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.leftGroup {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.cardTitle {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.cardDate {
+    font-size: 0.75rem;
+    color: var(--color-text-tertiary);
+}
+
+.cardMoney {
+    text-align: right;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.cardMoneySub {
+    display: block;
+    font-size: 0.7rem;
+    color: var(--color-text-tertiary);
+}
+
+/* EXPANDED SECTION */
+.itemsList {
+    margin-top: 0.5rem;
+    border-top: 1px dashed var(--color-border);
+    padding-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.itemRow {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+}
+
+.itemInputName {
+    flex: 1;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 2px 4px;
+    font-size: 0.8rem;
+}
+
+.itemInputName:focus {
+    border-color: var(--color-brand-primary);
+    background: #fff;
+}
+
+.itemInputCost {
+    width: 60px;
+    text-align: right;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 2px 4px;
+    font-size: 0.8rem;
+}
+
+.itemInputCost:focus {
+    border-color: var(--color-brand-primary);
+    background: #fff;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+}
+
+.textBtn {
+    background: none;
+    border: none;
+    font-size: 0.75rem;
+    color: var(--color-brand-primary);
+    cursor: pointer;
+    padding: 0;
+}
+
+.textBtn:hover {
+    text-decoration: underline;
+}
+
+.waterline {
+    position: absolute;
+    left: 0;
+    right: 0;
+    border-top: 2px dashed var(--color-red-primary, #ef4444);
+    pointer-events: none;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+}
+
+.waterlineLabel {
+    background: var(--color-red-primary, #ef4444);
+    color: white;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 999px;
+    margin-left: -10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}

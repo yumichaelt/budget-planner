@@ -1,0 +1,164 @@
+.wrapper {
+    position: relative;
+}
+
+.triggerBtn {
+    background: transparent;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    padding: 8px 12px;
+    border-radius: 12px;
+    transition: background 0.2s;
+}
+
+.triggerBtn:hover {
+    background: rgba(0, 0, 0, 0.03);
+}
+
+.label {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    font-weight: 500;
+}
+
+.value {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.popover {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 8px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    padding: 16px;
+    width: 280px;
+    z-index: 50;
+    border: 1px solid #f1f5f9;
+}
+
+.popoverHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.popoverHeader h3 {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    margin: 0;
+    font-family: var(--font-sans);
+}
+
+.closeBtn {
+    background: transparent;
+    border: none;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+}
+
+.closeBtn:hover {
+    background: #f1f5f9;
+}
+
+.inputGroup {
+    display: flex;
+    align-items: center;
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 4px 8px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 16px;
+}
+
+.currency {
+    color: var(--color-text-secondary);
+    font-weight: 600;
+}
+
+.input {
+    border: none;
+    background: transparent;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    width: 100%;
+    padding: 8px;
+    outline: none;
+    font-family: var(--font-serif);
+}
+
+.saveBtn {
+    background: var(--color-green-primary);
+    border: none;
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.saveBtn:hover {
+    background: #2c4f4a;
+}
+
+.history {
+    border-top: 1px solid #f1f5f9;
+    padding-top: 12px;
+}
+
+.history h4 {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+    margin: 0 0 8px 0;
+    font-family: var(--font-sans);
+}
+
+.historyList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.historyItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.875rem;
+}
+
+.historyMeta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--color-text-secondary);
+}
+
+.trendUp {
+    color: var(--color-green-accent);
+}
+
+.trendDown {
+    color: #ef4444;
+}
+
+.historyAmount {
+    font-weight: 500;
+    color: var(--color-text-primary);
+}

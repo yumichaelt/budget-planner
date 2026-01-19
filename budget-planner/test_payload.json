@@ -1,0 +1,8 @@
+{
+    "prompt": "How much did I spend on food?",
+    "history": [],
+    "currentBalanceCents": 100000,
+    "safetyNetCents": 50000,
+    "activeProjects": [],
+    "recurringEvents": []
+}

@@ -1,0 +1,131 @@
+.container {
+    padding: 1rem;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    padding: 0 0.5rem;
+}
+
+.titleGroup {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.statusPill {
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 99px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.statusSafe {
+    background: #f0fdf4;
+    color: var(--color-green-primary);
+    border: 1px solid #dcfce7;
+}
+
+.statusWarn {
+    background: #fffbeb;
+    color: #d97706;
+    border: 1px solid #fef3c7;
+}
+
+.statusCritical {
+    background: #fef2f2;
+    color: #ef4444;
+    border: 1px solid #fee2e2;
+}
+
+.controlsRow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.iconButton {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--color-text-secondary);
+    font-size: 0.75rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.iconButton:hover {
+    background: #f1f5f9;
+    color: var(--color-text-primary);
+}
+
+.iconButton.activeIcon {
+    background: #e2e8f0;
+    color: var(--color-text-primary);
+}
+
+.toggles {
+    display: flex;
+    background: #f1f5f9;
+    padding: 4px;
+    border-radius: 12px;
+    gap: 4px;
+}
+
+.toggle {
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.toggle:hover {
+    color: var(--color-text-primary);
+}
+
+.toggle.active {
+    background: #fff;
+    color: var(--color-text-primary);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.hint {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    padding: 0 8px;
+}
+
+.chartWrapper {
+    flex: 1;
+    min-height: 0;
+    /* Added negative margin to pull Brush closer to bottom if needed, 
+       but standard flex behavior is usually safer. */
+}

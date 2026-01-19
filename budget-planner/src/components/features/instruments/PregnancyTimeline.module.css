@@ -1,0 +1,136 @@
+.container {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-text-secondary);
+    font-weight: 600;
+}
+
+.statusPill {
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 99px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.statusPill.safe {
+    background: #f0fdf4;
+    color: var(--color-green-primary);
+    border: 1px solid #dcfce7;
+}
+
+.statusPill.warn {
+    background: #fffbeb;
+    color: #d97706;
+    border: 1px solid #fef3c7;
+}
+
+.statusPill.critical {
+    background: #fef2f2;
+    color: #ef4444;
+    border: 1px solid #fee2e2;
+}
+
+.timelineWrapper {
+    position: relative;
+    padding: 1rem 0;
+}
+
+.track {
+    height: 8px;
+    background: #f1f5f9;
+    border-radius: 4px;
+    width: 100%;
+    position: relative;
+}
+
+.progress {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, #f472b6 0%, #a78bfa 100%);
+    border-radius: 4px;
+    transition: width 1s ease-out;
+}
+
+.marker {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 16px;
+    height: 16px;
+    background: #ffffff;
+    border: 3px solid #a78bfa;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 2;
+}
+
+/* Trimester Dividers */
+.divider {
+    position: absolute;
+    top: -4px;
+    bottom: -4px;
+    width: 2px;
+    background: #cbd5e1;
+    z-index: 1;
+    /* Transformation handled in inline style to center on point */
+}
+
+.labels {
+    position: relative;
+    height: 20px;
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+    font-weight: 500;
+}
+
+.labelItem {
+    position: absolute;
+    transform: translateX(-50%);
+    white-space: nowrap;
+}
+
+.currentInfo {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    font-family: var(--font-serif);
+}
+
+.subInfo {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}
+
+.emptyState {
+    text-align: center;
+    padding: 1rem;
+    color: var(--color-text-secondary);
+    font-style: italic;
+    background: #f8fafc;
+    border-radius: 12px;
+}

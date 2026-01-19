@@ -1,0 +1,63 @@
+.gaugeContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 12px 24px;
+    background: var(--color-background-elevated);
+    border-bottom: 1px solid var(--color-border);
+    gap: 16px;
+    font-family: var(--font-sans);
+}
+
+.label {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.value {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.infinite {
+    color: var(--color-green-primary);
+}
+
+.warning {
+    color: var(--color-yellow-primary);
+}
+
+.danger {
+    color: var(--color-red-primary);
+}
+
+.pill {
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.pill.safe {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.pill.warn {
+    background: #fef9c3;
+    color: #854d0e;
+}
+
+.pill.critical {
+    background: #fee2e2;
+    color: #991b1b;
+}
